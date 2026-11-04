@@ -1,26 +1,32 @@
-CITY MOBILE ATTINGAL — DEMO WEBSITE
-Created by Nexshaly Studio
+CITY MOBILE ATTINGAL — WEBSITE DEMO
+===================================
 
-FILES
-- index.html: website structure and content
-- style.css: responsive styling and visuals
-- script.js: mobile navigation and current year
+Files:
+- index.html
+- style.css
+- script.js
+- assets/city-mobile-storefront.webp
+- assets/city-mobile-shopping-bag.webp
 
-PREVIEW
-Open index.html in a browser. The website is static and mobile responsive.
+HOW TO PREVIEW
+1. Extract the ZIP.
+2. Open index.html in Chrome or another browser.
 
-PUBLISH WITH GITHUB PAGES
-1. Create a GitHub repository, for example: city-mobile-demo
-2. Upload index.html, style.css and script.js directly into the repository root.
+HOW TO PUBLISH WITH GITHUB PAGES
+1. Create a repository named city-mobile-demo.
+2. Upload the files and the assets folder directly into the repository root.
 3. Open Settings > Pages.
-4. Select Deploy from a branch, choose main and /(root), then Save.
+4. Choose Deploy from a branch, branch main, folder /(root), then Save.
+5. Your expected URL is https://nexshalystudio.github.io/city-mobile-demo/
 
-IMPORTANT DEMO NOTES
-- This is an unofficial concept prepared by Nexshaly Studio, not an official City Mobile website.
-- Product categories are illustrative. No actual stock, model availability, pricing, warranty or service promises are represented.
-- Confirm all store details and obtain permission before publishing as an official business website.
-- Store phone/WhatsApp: +91 96455 57555
+CUSTOMER DETAILS USED
+- City Mobile, College Junction Main Road, Attingal, Kerala 695101
+- 94472 70488 and 96455 57555
 - Instagram: https://www.instagram.com/citymobile_attingal/
-- Address and hours are based on details supplied by the prospective client brief; hours can change.
-- Contact links open WhatsApp, phone dialler, Instagram and Google Maps search.
-- No backend, payment gateway, inventory system or admin panel is included.
+- Store hours shown: Mon-Sat 9 AM-9 PM; Sunday hours marked as variable.
+- Google rating shown as 3.9/5 from 337 reviews (as supplied).
+
+IMPORTANT
+This is an unofficial concept prepared by Nexshaly Studio. Confirm all business details,
+services, products, hours and permissions with the owner before publishing publicly.
+Product cards are category previews only; no unverified stock or prices are claimed.
