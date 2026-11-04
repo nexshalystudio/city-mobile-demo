@@ -1,32 +1,26 @@
-NEXSHALY STUDIO — CLIENT PREVIEW MANAGER
-=========================================
-Open index.html in a modern browser.
+CITY MOBILE ATTINGAL — DEMO WEBSITE
+Created by Nexshaly Studio
 
-NEW IN THIS VERSION
-- Attingal prospect tracker preloaded with 13 prospects supplied by the user (including City Mobile).
-- One Hub Mobiles included as an additional demo client.
-- City Mobile added: +91 96455 57555, N.H. 47 near Bhima Jewellers, Instagram link and supplied rating/review details.
-- Separate website status, outreach status and demo status for each prospect.
-- Demo Created / Demo Pending labels and a live dashboard count.
-- Edit each prospect to update the phone, website status, outreach, demo link and notes.
-- Essentialz, iStore Attingal and One Hub Mobiles are marked Demo Created.
-- Essentialz is marked “No website listed”; all other imported prospects are “Unverified”.
-- Existing client preview pipeline remains available.
+FILES
+- index.html: website structure and content
+- style.css: responsive styling and visuals
+- script.js: mobile navigation and current year
 
-FEATURES
-- Add, edit, search and filter client preview records
-- Client decision statuses: Waiting, Interested, Paid / approved, Declined, Removed
-- Export records to JSON
-- Confirmation before decline, mark removed, and delete record
-- Responsive futuristic design
+PREVIEW
+Open index.html in a browser. The website is static and mobile responsive.
 
-IMPORTANT
-- Records are stored in localStorage in this browser on this device only. No account, cloud sync, or backup.
-- Existing browser records are preserved; imported prospect records are added if missing.
-- The imported data reflects the user's supplied prospect list, not a fresh verification.
-- “No website listed” means no website was listed in the supplied tracker; it is not proof that no website exists.
-- Demo Created means a concept was prepared; it does not imply client approval or a live production website.
-- Marking a preview Removed changes only the tracker. It does NOT delete or unpublish a deployed website.
-- Don't store passwords, payment details or sensitive customer information.
-- This tool does not scrape Google or message business owners.
-- Verify public business facts and get permission where needed for logos/photos.
+PUBLISH WITH GITHUB PAGES
+1. Create a GitHub repository, for example: city-mobile-demo
+2. Upload index.html, style.css and script.js directly into the repository root.
+3. Open Settings > Pages.
+4. Select Deploy from a branch, choose main and /(root), then Save.
+
+IMPORTANT DEMO NOTES
+- This is an unofficial concept prepared by Nexshaly Studio, not an official City Mobile website.
+- Product categories are illustrative. No actual stock, model availability, pricing, warranty or service promises are represented.
+- Confirm all store details and obtain permission before publishing as an official business website.
+- Store phone/WhatsApp: +91 96455 57555
+- Instagram: https://www.instagram.com/citymobile_attingal/
+- Address and hours are based on details supplied by the prospective client brief; hours can change.
+- Contact links open WhatsApp, phone dialler, Instagram and Google Maps search.
+- No backend, payment gateway, inventory system or admin panel is included.
