@@ -30,3 +30,13 @@ IMPORTANT
 This is an unofficial concept prepared by Nexshaly Studio. Confirm all business details,
 services, products, hours and permissions with the owner before publishing publicly.
 Product cards are category previews only; no unverified stock or prices are claimed.
+
+DESIGN UPDATE
+-------------
+This version follows the lime-green, black and electric-blue look in the reference screenshot.
+The two photos supplied earlier are NOT included or displayed anywhere on the website.
+The hero and about sections use CSS typography/graphics instead of photographs.
+
+COLOR UPDATE
+------------
+The lime-green palette has been changed to a warm City Mobile shopping-bag-inspired orange, cream, white and charcoal palette.
